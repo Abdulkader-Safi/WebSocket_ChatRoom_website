@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- View 1: Name Screen -->
+  <div id="name-screen" class="view active">
+    <div class="name-card">
+      <h1>Chat</h1>
+      <input type="text" id="username-input" placeholder="Enter your name" maxlength="20" autofocus />
+      <button id="join-btn">Join Chat</button>
+    </div>
+  </div>
+
+  <!-- View 2: Room List -->
+  <div id="room-list-screen" class="view">
+    <div class="room-list-container">
+      <header class="room-list-header">
+        <h2>Rooms</h2>
+        <span id="current-user" class="current-user"></span>
+      </header>
+      <div id="rooms" class="rooms"></div>
+      <div class="create-room-form">
+        <input type="text" id="new-room-input" placeholder="New room name" maxlength="30" />
+        <button id="create-room-btn">Create</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- View 3: Chat View -->
+  <div id="chat-screen" class="view">
+    <div class="chat-container">
+      <header class="chat-header">
+        <button id="back-btn" class="back-btn">&larr; Rooms</button>
+        <h2 id="room-name"></h2>
+      </header>
+      <div class="chat-body">
+        <div id="messages" class="messages"></div>
+        <aside id="online-users" class="online-users">
+          <h3>Online</h3>
+          <ul id="user-list"></ul>
+        </aside>
+      </div>
+      <div class="chat-input">
+        <input type="text" id="message-input" placeholder="Type a message..." />
+        <button id="send-btn">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="frontend.ts"></script>
+</body>
+</html>
